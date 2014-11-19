@@ -62,17 +62,3 @@ Documentation:
 Paper:
 * ~~Add an example for bertiniTrackHomotopy~~
 * ~~Fix typos~~
-
-### The "minutes" of October 1
-
-Here is what is left to do:
-
-Paper: 
-
-*Jose will add a example and/or a few sentences about the isProjective option.  The paper will cycle through everyone one more time - Dan, Liz, Anton
-
-Package:
-
-* Make sure we have all tests.  Jose to add isProjective test.
-* Fix refineSols. Right now M2 truncates the Bertini output which not good.  Anton is fixing this.
-* Documentation.  Liz to do final cleanup.  Then someone can take a final look at the text (Dan, Anton?)
