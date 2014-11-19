@@ -38,7 +38,7 @@ For the time-being, I added a note in the documentation about acceptable variabl
 * ~~Some functions don't set `SolutionStatus=>...` in the output points. E.g., `bertiniTrackHomotopy`.~~
 * ~~There is a lot of keys with no documentation: run `installPackage "Bertini"` to see.~~
 
-* See directory `bugs/anton/Bertini/` for more known bugs.
+* See directory `.../packages/Bertini/bugs/` for more known bugs.
 
 ### Todo list for revision
 
