@@ -1,21 +1,3 @@
-# Bertini package wiki
-### How to git? (simplified manual)
-* Clone a repo: 
-`git clone git@github.com:antonleykin/M2.git`
-* The directory of interest:
-`cd M2/M2/Macaulay2/packages`
-* Switch to our branch: 
-`git checkout Bertini`
-* Pull in the changes from repo: 
-`git pull`
-* Commit (after making changes locally): 
-`git commit -a -m "message for the log"`  
-* Push the local commits: 
-`git push`
-* At any time see the status (in particular, it tells you which branch you are on): 
-`git status`
-* Graphical tool: 
-`gitk` (for Linux)
 
 ### Current bugs and issues
 
@@ -39,26 +21,3 @@ For the time-being, I added a note in the documentation about acceptable variabl
 * ~~There is a lot of keys with no documentation: run `installPackage "Bertini"` to see.~~
 
 * See directory `.../packages/Bertini/bugs/` for more known bugs.
-
-### Todo list for revision
-
-
-
-Software:
-* ~~Resolve the error that occurs with bertiniRefineSols (see review).~~ This is as resolved as it will get for now.
-* ~~Update bertiniZeroDimSolve so that the function outputs information about singular points, in particular, let's add an "isSingularSolution" flag and any other's that Dan suggests.~~
-* ~~Add Multiplicity flag.~~
-* ~~Add message to alert user of path failures.~~
-* ~~Add a way to control how verbose the package is.~~
-
-Documentation:
-* ~~On the main page, add a blurb telling users that they can change the executable path for Bertini by updating the init-Bertini.m2 file.  (Or maybe Anton has a better suggestion to handle this issue that was brought up in the review?)~~
-* ~~Say that bertiniRefineSols only refines non-singular points.~~
-* ~~Say that bertiniRefineSols does not refine non homogenous coordinates.~~---To get this to work we would have to do a linear algebra solve. Jose thinks we should do this in the next version. 
-* Add examples showing how to deal with homogeneous systems in ~~bertiniTrackHomotopy~~, ~~bertiniParameterHomotopy~~, and bertiniRefineSols. 
-* ~~Add a bertiniParameterHomotopy and bertiniTrackHomotopy with ISPROJECTIVE example to the documentation.~~
-
-
-Paper:
-* ~~Add an example for bertiniTrackHomotopy~~
-* ~~Fix typos~~
